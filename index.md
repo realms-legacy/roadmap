@@ -3,7 +3,7 @@ If you're wondering how the game is evolving, make sure to check this website re
 
 *If you wish to see features to be added to this list, you can suggest them on our [Discord server](https://discord.gg/tK7KE5rBSS).*
 
-**Last updated on: 08/01/2026**
+**Last updated on: 12/10/2026**
 
 ### Legend
 - ✅ Ready and tested
@@ -18,6 +18,10 @@ If you're wondering how the game is evolving, make sure to check this website re
     - ✅ Private island
     - ✅ Celestia
 - 🟢 Save files
+    - 🟢 Creation
+    - 🟠 Editing
+    - 🟢 Deleting
+    - 🟢 Coop & mega (4 max member & 8 max members)
 - 🟡 Private island system
     - 🟢 Building
     - 🟢 Saving & loading
@@ -41,7 +45,7 @@ If you're wondering how the game is evolving, make sure to check this website re
 - 🟡 Polishing
     - 🟡 SFX
     - 🟡 Animations
-    - 🟡 3D optimizations
+    - 🟢3D optimizations
 - 🟡 Mobile + console support
 
 ## Planned features (non exhaustive list)
@@ -67,7 +71,7 @@ If you're wondering how the game is evolving, make sure to check this website re
 - ...
 
 ### Links
-- [YouTube](https://www.youtube.com/@iamsylr)
+- [YouTube](https://www.youtube.com/@sylrdev)
 - [Discord](https://discord.gg/tK7KE5rBSS)
 - [Twitter/X](https://x.com/CaelumGames)
 - [Roblox Group](https://www.roblox.com/communities/32808823/The-Realmians#!/about)
