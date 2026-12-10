@@ -19,15 +19,15 @@ If you're wondering how the game is evolving, make sure to check this website re
     - ✅ Celestia
 - 🟢 Save files
     - 🟢 Creation
-    - 🟠 Editing
+    - 🟡 Editing
     - 🟢 Deleting
     - 🟢 Coop & mega (4 max member & 8 max members)
 - 🟡 Private island system
     - 🟢 Building
     - 🟢 Saving & loading
-    - 🟠 Data compression
+    - 🟡 Data compression
     - 🔴 Backend rewrite with ECS
-    - 🟠 Visiting + persistent permissions
+    - 🟡 Visiting + persistent permissions
 - 🟢 Crafting
 - 🟡 NPCS
     - 🟢 Shops
